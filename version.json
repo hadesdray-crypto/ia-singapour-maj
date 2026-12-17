@@ -1,11 +1,23 @@
 {
- "code": 29,
- "nom": "1.7.0",
- "date": "2026-12-17T20:50:33.696Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.7.0/IA-gratuite-Singapour-1.7.0.apk",
- "taille": 19241856,
- "sha256": "cccf9a29f526ee26d04dbbb6dcdaa1d81b65bfd512dbadc28dea79b79f033039",
+ "code": 30,
+ "nom": "1.8.0",
+ "date": "2026-12-17T21:49:14.214Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.8.0/IA-gratuite-Singapour-1.8.0.apk",
+ "taille": 19277540,
+ "sha256": "2baad1018db22960149a427b2e5bb7075015302bee871ddecb150b4604a3b7b6",
  "historique": [
+  {
+   "code": 30,
+   "nom": "1.8.0",
+   "date": "17/12/2026",
+   "changements": [
+    "🙂 Mes visages : enregistrez une ou plusieurs personnes avec leur prénom ; leur vrai visage est envoyé à Agnes dans tous les outils, et l’application s’en souvient",
+    "Plusieurs personnes : ensemble sur chaque image, ou selon le prénom écrit dans la demande",
+    "Contrôle de la ressemblance : chaque image est comparée à la photo, et refaite une fois si ce n’est pas la même personne",
+    "Partout où une photo est demandée, vos visages enregistrés sont proposés",
+    "Studio Clip : le visage choisi devient le personnage principal ; Production : choisissez le visage de chaque personnage"
+   ]
+  },
   {
    "code": 29,
    "nom": "1.7.0",
