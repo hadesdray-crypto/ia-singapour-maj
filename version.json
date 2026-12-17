@@ -1,11 +1,24 @@
 {
- "code": 21,
- "nom": "1.2.1",
- "date": "2026-12-17T13:27:18.894Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.2.1/IA-gratuite-Singapour-1.2.1.apk",
- "taille": 19034863,
- "sha256": "3d976977625880a394565edc13b097ce6c11409ed5e20866b88d62634ab12d8f",
+ "code": 22,
+ "nom": "1.3.0",
+ "date": "2026-12-17T13:34:08.334Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.3.0/IA-gratuite-Singapour-1.3.0.apk",
+ "taille": 19054675,
+ "sha256": "dd8b2a63aa1efe041fde76d1ec548ad4c6b9648ccceefd6b37d8d82eefccfe45",
  "historique": [
+  {
+   "code": 22,
+   "nom": "1.3.0",
+   "date": "17/12/2026",
+   "changements": [
+    "Studio Clip : les plans changent au début des mesures, et chaque « drop » commence un nouveau plan",
+    "👥 Fiches personnages (jusqu’à 4) : nom, description et photo ; l’IA les place dans les bons plans et Agnes reçoit leurs photos pour qu’ils restent identiques",
+    "Couleurs selon les parties : refrains chauds, pont froid, intro et fin plus sombres",
+    "Relief 3D : Agnes refait le décor sans les personnages, l’appli les découpe et les fait bouger devant le décor",
+    "🎞️ Ligne du temps tactile : régler le mouvement et la transition d’un plan, voir un passage seul, déplacer une coupe d’un temps, couper ou fusionner des plans",
+    "Fabriquer plusieurs formats à la suite : TikTok 9:16, YouTube 16:9, Instagram 1:1"
+   ]
+  },
   {
    "code": 21,
    "nom": "1.2.1",
