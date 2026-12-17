@@ -1,11 +1,24 @@
 {
- "code": 16,
- "nom": "1.1.6",
- "date": "2026-12-17T12:52:50.242Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.1.6/IA-gratuite-Singapour-1.1.6.apk",
- "taille": 18986968,
- "sha256": "b6b4ffa11c8ab896719acc6043b05f6176f42dd1e97798a81c009ce568c3da03",
+ "code": 17,
+ "nom": "1.1.7",
+ "date": "2026-12-17T13:03:35.406Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.1.7/IA-gratuite-Singapour-1.1.7.apk",
+ "taille": 19001000,
+ "sha256": "d809ff2c6c5eb51dc200c2dce5a3ac782a82046e584b35babf8d4078dc6637f2",
  "historique": [
+  {
+   "code": 17,
+   "nom": "1.1.7",
+   "date": "17/12/2026",
+   "changements": [
+    "Studio Clip : les images suivent les paroles, plan par plan (chaque image illustre la phrase chantée à ce moment)",
+    "Les refrains reviennent sur les mêmes images fortes ; les couplets racontent l’histoire",
+    "🧠 Analyse des paroles par Agnes : refrains, thèmes, ambiance, style conseillé",
+    "👆 Caler les paroles en rythme : touchez l’écran au début de chaque phrase pendant que la chanson joue",
+    "⚡ Option au choix : Gemini trouve les paroles tout seul, calées à la seconde (avec votre clé)",
+    "Les paroles s’affichent dans le clip au moment exact où elles sont chantées"
+   ]
+  },
   {
    "code": 16,
    "nom": "1.1.6",
