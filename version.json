@@ -1,11 +1,22 @@
 {
- "code": 30,
- "nom": "1.8.0",
- "date": "2026-12-17T21:49:14.214Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.8.0/IA-gratuite-Singapour-1.8.0.apk",
- "taille": 19277540,
- "sha256": "2baad1018db22960149a427b2e5bb7075015302bee871ddecb150b4604a3b7b6",
+ "code": 31,
+ "nom": "1.9.0",
+ "date": "2026-12-17T23:30:08.510Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.9.0/IA-gratuite-Singapour-1.9.0.apk",
+ "taille": 19321368,
+ "sha256": "31ff2a5210bc682d9e928c5733ea0170526b186974f505446b1e0dfbf425cfc2",
  "historique": [
+  {
+   "code": 31,
+   "nom": "1.9.0",
+   "date": "18/12/2026",
+   "changements": [
+    "Jusqu'à 10 personnes sur une image (4 en scène libre, 10 en photo de groupe posée)",
+    "Nouvel outil « Photo de groupe » : 2K ou 4K, photo, BD, cartoon ; chaque visage est noté, et un visage raté est refait seul sans toucher au reste",
+    "Barre « Qui sera dans les images ? » visible en haut de chaque outil : qui est choisi, et avec qui la dernière image a été faite",
+    "Enfants possibles dans Mes visages ; un vrai visage n'est jamais mis dans une image dénudée"
+   ]
+  },
   {
    "code": 30,
    "nom": "1.8.0",
