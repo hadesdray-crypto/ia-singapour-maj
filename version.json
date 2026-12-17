@@ -1,11 +1,20 @@
 {
- "code": 23,
- "nom": "1.3.1",
- "date": "2026-12-17T13:50:31.857Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.3.1/IA-gratuite-Singapour-1.3.1.apk",
- "taille": 19055243,
- "sha256": "ac82abc3c4ef2c8e4d978af032a6e187d95613ec6a111f4e4d78ca4dee0ec26c",
+ "code": 24,
+ "nom": "1.3.2",
+ "date": "2026-12-17T13:53:33.023Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.3.2/IA-gratuite-Singapour-1.3.2.apk",
+ "taille": 19058747,
+ "sha256": "710bee78f97ded5c7f5c40671e35c67c30db55eacc1fd731908977b63237ced8",
  "historique": [
+  {
+   "code": 24,
+   "nom": "1.3.2",
+   "date": "17/12/2026",
+   "changements": [
+    "Studio Clip : le style choisi ne change plus votre demande — il donne seulement le rendu (grain, couleurs, lumière, trait) ; les personnages, leurs vêtements et le décor restent ceux que vous demandez",
+    "Plus d’images coupées en deux (écran partagé)"
+   ]
+  },
   {
    "code": 23,
    "nom": "1.3.1",
