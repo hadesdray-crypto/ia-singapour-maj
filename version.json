@@ -1,11 +1,21 @@
 {
- "code": 18,
- "nom": "1.1.8",
- "date": "2026-12-17T13:08:25.645Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.1.8/IA-gratuite-Singapour-1.1.8.apk",
- "taille": 19008120,
- "sha256": "933ba927255c0e28ab326d4a60dba8b39f94a17880216d87d2d9d012e65170aa",
+ "code": 19,
+ "nom": "1.1.9",
+ "date": "2026-12-17T13:12:50.539Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.1.9/IA-gratuite-Singapour-1.1.9.apk",
+ "taille": 19009876,
+ "sha256": "855f1616850ceecef7dc1268ee5272ed38ebfb4d2c0cb0ee5a5b900a321791e5",
  "historique": [
+  {
+   "code": 19,
+   "nom": "1.1.9",
+   "date": "17/12/2026",
+   "changements": [
+    "Studio Clip réparé : « réponse de l’IA illisible » quand il y avait beaucoup de plans (Agnes réfléchissait en silence et la réponse était coupée) ; 24 plans sont maintenant écrits en quelques secondes",
+    "Si une réponse arrive quand même incomplète, l’appli garde les plans reçus et demande seulement les suivants ; elle réessaie toute seule une fois",
+    "Assistant : plus de place pour répondre, descriptions d’images plus détaillées"
+   ]
+  },
   {
    "code": 18,
    "nom": "1.1.8",
