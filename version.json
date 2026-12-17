@@ -1,11 +1,23 @@
 {
- "code": 25,
- "nom": "1.4.0",
- "date": "2026-12-17T14:39:46.573Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.4.0/IA-gratuite-Singapour-1.4.0.apk",
- "taille": 19123599,
- "sha256": "311d6f942fb24fd2dc8341a6d7c995d4efbc5c016b93a48fb5d0efc914cdee55",
+ "code": 26,
+ "nom": "1.5.0",
+ "date": "2026-12-17T16:09:42.859Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.5.0/IA-gratuite-Singapour-1.5.0.apk",
+ "taille": 19152823,
+ "sha256": "3513eb233e8aaa4039ea30bedf8a5fde78a0c5d721cb04e591d6f4162c65ae50",
  "historique": [
+  {
+   "code": 26,
+   "nom": "1.5.0",
+   "date": "17/12/2026",
+   "changements": [
+    "9 nouvelles IA vidéo au choix : Zhipu CogVideoX-Flash (gratuit officiel), Movoa, FreeImageToVideo, Muapi, Medeo, Manus, Kandinsky 6, plus vos deux PC (système en pause)",
+    "Production : toutes les IA vidéo travaillent en même temps, chacune sur un plan différent ; quand l’une est saturée, les autres continuent",
+    "17 nouveaux liens gratuits dans l’onglet 🌐 Sites (Chine, Singapour, Russie, logiciels libres), avec leur quota",
+    "🔐 Coffre : une place pour chaque nouvelle clé, avec le lien pour la créer",
+    "Studio Clip : choix de l’IA qui fait les vraies vidéos"
+   ]
+  },
   {
    "code": 25,
    "nom": "1.4.0",
