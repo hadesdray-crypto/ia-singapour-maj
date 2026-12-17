@@ -1,11 +1,22 @@
 {
- "code": 24,
- "nom": "1.3.2",
- "date": "2026-12-17T13:53:33.023Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.3.2/IA-gratuite-Singapour-1.3.2.apk",
- "taille": 19058747,
- "sha256": "710bee78f97ded5c7f5c40671e35c67c30db55eacc1fd731908977b63237ced8",
+ "code": 25,
+ "nom": "1.4.0",
+ "date": "2026-12-17T14:39:46.573Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.4.0/IA-gratuite-Singapour-1.4.0.apk",
+ "taille": 19123599,
+ "sha256": "311d6f942fb24fd2dc8341a6d7c995d4efbc5c016b93a48fb5d0efc914cdee55",
  "historique": [
+  {
+   "code": 25,
+   "nom": "1.4.0",
+   "date": "17/12/2026",
+   "changements": [
+    "🎥 PRODUCTION (accueil) : de l’histoire au film, automatiquement — scénario en plans, personnages, toutes les images, storyboard enregistré, vidéos, film monté",
+    "L’IA de l’accueil propose « 🎬 Fabriquer ce scénario » sous un scénario écrit dans la conversation : plus besoin de recopier les plans",
+    "Vidéos : Agnes d’abord, puis les secours cochés quand elle est saturée (LTX, Wan 2.2, CogVideoX), puis le PC ROG la nuit ; les plans sans vidéo restent en image animée",
+    "Storyboard en planches dans la galerie ; film avec titre, sous-titres et musique au choix ; tout se reprend dans Mes projets"
+   ]
+  },
   {
    "code": 24,
    "nom": "1.3.2",
