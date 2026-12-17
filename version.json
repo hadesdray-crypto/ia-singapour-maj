@@ -1,11 +1,23 @@
 {
- "code": 15,
- "nom": "1.1.5",
- "date": "2026-12-17T12:46:41.002Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.1.5/IA-gratuite-Singapour-1.1.5.apk",
- "taille": 18979650,
- "sha256": "25d843e89220f76525b18382a2871b368d2acdcbaa35e6b4f028f81f435f1021",
+ "code": 16,
+ "nom": "1.1.6",
+ "date": "2026-12-17T12:52:50.242Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.1.6/IA-gratuite-Singapour-1.1.6.apk",
+ "taille": 18986968,
+ "sha256": "b6b4ffa11c8ab896719acc6043b05f6176f42dd1e97798a81c009ce568c3da03",
  "historique": [
+  {
+   "code": 16,
+   "nom": "1.1.6",
+   "date": "17/12/2026",
+   "changements": [
+    "Studio Clip réparé : la fabrication restait bloquée à 0 min 00 s (son lancé trop tard, bloqué par Android) ; le son démarre maintenant au moment du toucher",
+    "Clip : messages clairs à chaque étape (préparation, fabrication en %, finalisation) ; si ça se bloque, l’appli l’explique et propose « Reprendre »",
+    "Clip : chaque plan affiche « ⏳ image en cours… » pendant sa création, ou « ❌ ratée »",
+    "Nouveau réglage : langue des descriptions envoyées aux IA (automatique, anglais, français, chinois) ; l’appli reste en français et l’IA ne répond plus dans d’autres langues",
+    "Toutes les IA : bouton « ✨ Améliorer ma description » (vous écrivez en français, l’IA la rend précise dans la bonne langue)"
+   ]
+  },
   {
    "code": 15,
    "nom": "1.1.5",
