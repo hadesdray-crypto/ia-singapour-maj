@@ -1,11 +1,22 @@
 {
- "code": 20,
- "nom": "1.2.0",
- "date": "2026-12-17T13:17:58.539Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.2.0/IA-gratuite-Singapour-1.2.0.apk",
- "taille": 19025359,
- "sha256": "d7643ab07e409d0da14920ad55597e6761417ca9b80436aa1a4e1980ccd2e983",
+ "code": 21,
+ "nom": "1.2.1",
+ "date": "2026-12-17T13:27:18.894Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.2.1/IA-gratuite-Singapour-1.2.1.apk",
+ "taille": 19034863,
+ "sha256": "3d976977625880a394565edc13b097ce6c11409ed5e20866b88d62634ab12d8f",
  "historique": [
+  {
+   "code": 21,
+   "nom": "1.2.1",
+   "date": "17/12/2026",
+   "changements": [
+    "Studio Clip : les images réagissent à chaque instrument (grosse caisse = coups de zoom, basse = lumière, voix = reflets, cymbales = particules)",
+    "Les « drops » (moments où la musique explose) sont repérés : flash et secousse à cet instant",
+    "Plusieurs images par plan : Agnes crée le gros plan (et le détail) de la même scène ; le montage passe du plan large au gros plan en rythme",
+    "L’analyse de la chanson affiche les coups de grosse caisse, les mesures et les drops trouvés"
+   ]
+  },
   {
    "code": 20,
    "nom": "1.2.0",
