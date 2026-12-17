@@ -1,11 +1,23 @@
 {
- "code": 27,
- "nom": "1.5.1",
- "date": "2026-12-17T17:32:39.604Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.5.1/IA-gratuite-Singapour-1.5.1.apk",
- "taille": 19161108,
- "sha256": "10dc415f3c73203700e05a0a49576627e7ebd18c63119c8e491517fbe5552d92",
+ "code": 28,
+ "nom": "1.6.0",
+ "date": "2026-12-17T17:46:33.378Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.6.0/IA-gratuite-Singapour-1.6.0.apk",
+ "taille": 19207830,
+ "sha256": "0fa57509ac51075a2d5dce43ca1adc287fca1bd266d9bfbefc70bb9ddd4099b1",
  "historique": [
+  {
+   "code": 28,
+   "nom": "1.6.0",
+   "date": "17/12/2026",
+   "changements": [
+    "🎞️ Mes vidéos : ajoutez vos propres vidéos (Grok, téléphone…) dans le clip ; l’application les place au bon endroit, ou vous choisissez l’endroit, la durée, le son et le cadrage",
+    "Après l’aperçu : « Ce clip vous convient ? » — oui pour fabriquer, non pour modifier",
+    "Export au choix : TikTok, YouTube, Instagram ; image jusqu’en Full HD (avant : 540p) ; son jusqu’à 320 kb/s ; bouton 📤 Envoyer vers une autre application",
+    "🔗 Comptes et clés : un compte se relie à l’endroit où l’application le demande, la clé est vérifiée, puis le bouton disparaît ; liste complète dans Paramètres",
+    "Réparé : des réglages ou des images d’un projet pouvaient être oubliés"
+   ]
+  },
   {
    "code": 27,
    "nom": "1.5.1",
