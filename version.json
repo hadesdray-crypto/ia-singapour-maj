@@ -1,11 +1,21 @@
 {
- "code": 14,
- "nom": "1.1.4",
- "date": "2026-12-17T12:33:52.676Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.1.4/IA-gratuite-Singapour-1.1.4.apk",
- "taille": 18972138,
- "sha256": "0e84bd0610102d313efb0ac9478aeed40f7a5e610dd7077ef6120c47793fb839",
+ "code": 15,
+ "nom": "1.1.5",
+ "date": "2026-12-17T12:46:41.002Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.1.5/IA-gratuite-Singapour-1.1.5.apk",
+ "taille": 18979650,
+ "sha256": "25d843e89220f76525b18382a2871b368d2acdcbaa35e6b4f028f81f435f1021",
  "historique": [
+  {
+   "code": 15,
+   "nom": "1.1.5",
+   "date": "17/12/2026",
+   "changements": [
+    "Studio Clip : touchez un plan pour le modifier en français, à l’écrit ou au micro 🎤 ; l’IA réécrit automatiquement la meilleure description et refait l’image",
+    "Bouton « Refaire l’image sans changer le texte » sur chaque plan",
+    "Correction : les pages ne passent plus sous l’heure en haut ni sous les boutons Android en bas"
+   ]
+  },
   {
    "code": 14,
    "nom": "1.1.4",
