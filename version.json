@@ -1,11 +1,23 @@
 {
- "code": 26,
- "nom": "1.5.0",
- "date": "2026-12-17T16:09:42.859Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.5.0/IA-gratuite-Singapour-1.5.0.apk",
- "taille": 19152823,
- "sha256": "3513eb233e8aaa4039ea30bedf8a5fde78a0c5d721cb04e591d6f4162c65ae50",
+ "code": 27,
+ "nom": "1.5.1",
+ "date": "2026-12-17T17:32:39.604Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.5.1/IA-gratuite-Singapour-1.5.1.apk",
+ "taille": 19161108,
+ "sha256": "10dc415f3c73203700e05a0a49576627e7ebd18c63119c8e491517fbe5552d92",
  "historique": [
+  {
+   "code": 27,
+   "nom": "1.5.1",
+   "date": "17/12/2026",
+   "changements": [
+    "RÉPARÉ : la création d’images semblait bloquée (clip et Production) ; les images arrivent maintenant 3 par 3 et s’affichent dès qu’elles sont prêtes",
+    "RÉPARÉ : les projets repris refusaient de créer certaines images",
+    "RÉPARÉ : la photo du personnage principal est maintenant utilisée, même seule — votre visage est dans le clip",
+    "Autres personnages : chacun avec sa photo",
+    "Si quelque chose ne marche pas (clé, limite, connexion), l’application le dit en clair"
+   ]
+  },
   {
    "code": 26,
    "nom": "1.5.0",
