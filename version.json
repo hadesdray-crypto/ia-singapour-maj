@@ -1,0 +1,123 @@
+{
+ "code": 14,
+ "nom": "1.1.4",
+ "date": "2026-12-17T12:33:52.676Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.1.4/IA-gratuite-Singapour-1.1.4.apk",
+ "taille": 18972138,
+ "sha256": "0e84bd0610102d313efb0ac9478aeed40f7a5e610dd7077ef6120c47793fb839",
+ "historique": [
+  {
+   "code": 14,
+   "nom": "1.1.4",
+   "date": "17/12/2026",
+   "changements": [
+    "Menu ⚙️ Paramètres (bouton en haut de l’accueil) : voix à voix haute oui/non et vitesse, mode du micro, format des images, nombre d’images, durée des vidéos, IA utilisée, écran allumé pendant les créations, taille du texte, pastille ⌂ 🎤, mises à jour automatiques, coffre, effacer le suivi ou les projets",
+    "Mises à jour : message clair tant que le service de mises à jour n’est pas en ligne"
+   ]
+  },
+  {
+   "code": 13,
+   "nom": "1.1.3",
+   "date": "17/12/2026",
+   "changements": [
+    "Gemini Nano Banana : la version la plus récente (gemini-3.1-flash-image) d’abord, les précédentes en secours ; même clé et même quota que vos autres usages",
+    "Agnes clairement IA principale par défaut ; en haut de « Toutes les IA » : l’IA principale actuelle et un bouton « Revenir à Agnes »",
+    "Changer d’IA principale demande une confirmation ; l’accueil indique l’IA utilisée pour les images et les vidéos",
+    "Chaque image de l’assistant indique « Créé avec … »"
+   ]
+  },
+  {
+   "code": 12,
+   "nom": "1.1.2",
+   "date": "17/12/2026",
+   "changements": [
+    "📁 Mes projets : tout ce qui est créé (images, vidéos, clips, fichiers des outils) en cours, en pause, terminé ou raté ; reprendre, modifier, refaire pareil, ou refaire avec une autre IA avec les mêmes réglages",
+    "🔐 Coffre à clés protégé par un code : toutes les clés rangées une fois, utilisées automatiquement partout ; une clé collée dans un outil est rangée toute seule",
+    "Studio Clip réparé : le bouton Aperçu n’arrête plus la fabrication ; arrêt seulement avec confirmation ; pause et reprise des images sans refaire celles déjà faites ; clip enregistré automatiquement dans la galerie et dans Mes projets",
+    "Grok, Gemini, Meta AI et 5 autres sites gratuits ajoutés (onglet 🌐 Sites)",
+    "Chaque IA indique si ses créations peuvent être vendues (✅), seulement en usage personnel (🏠) ou à vérifier (❓), avec un filtre « vente autorisée »",
+    "Pollinations réessaie tout seul quand il refuse (limite sans compte)"
+   ]
+  },
+  {
+   "code": 11,
+   "nom": "1.1.1",
+   "date": "17/12/2026",
+   "changements": [
+    "Page « Toutes les IA gratuites » : 13 IA d’images et 4 IA de vidéo, chacune expliquée en français (fonctionnement, quota, clé, testée ou non)",
+    "Nouvelles IA d’images : FLUX (Hugging Face, sans clé), SDXL Lightning et Leonardo Phoenix (Cloudflare), Gemini Nano Banana (Google), Kolors (Chine), FLUX NVIDIA",
+    "Nouvelles IA vidéo : LTX-Video (sans clé, quelques secondes), Wan 2.2 image de début → image de fin, CogVideoX (Chine)",
+    "Sélection : cochez les IA à utiliser, ★ pour l’IA préférée de l’assistant ; « Créer avec les IA cochées » ou comparer toutes",
+    "Assistant : utilise vos IA préférées ; si la vidéo Agnes bloque, il propose les autres IA vidéo prêtes"
+   ]
+  },
+  {
+   "code": 10,
+   "nom": "1.1.0",
+   "date": "17/12/2026",
+   "changements": [
+    "Les pages ne passent plus sous la barre d’état (heure, batterie) ni sous les boutons du téléphone, dans tous les outils",
+    "Micro 🎤 dans tous les outils : il écrit ce que vous dites dans la case choisie, et écoute jusqu’à ce que vous appuyiez de nouveau",
+    "Bouton Accueil ⌂ déplacé sur le côté droit, au milieu, avec le 🎤 ; on peut faire glisser la pastille avec le doigt, sa place est retenue"
+   ]
+  },
+  {
+   "code": 9,
+   "nom": "1.0.9",
+   "date": "17/12/2026",
+   "changements": [
+    "Voix de l’IA : boutons Pause, Reprendre (repart de la phrase en cours) et Stop ; bouton 🔊 pour réécouter une réponse",
+    "Mode enregistreur pour le micro : il écoute sans s’arrêter jusqu’à ce que vous appuyiez, puis envoie tout ; le mode appui simple reste disponible",
+    "Correction : sans clé Agnes, l’assistant ne se bloque plus après le premier message"
+   ]
+  },
+  {
+   "code": 8,
+   "nom": "1.0.8",
+   "date": "17/12/2026",
+   "changements": [
+    "Autres IA d’images gratuites en plus d’Agnes : Pollinations (sans clé), CogView-3-Flash (Chine), Cloudflare FLUX, Hugging Face FLUX, Together FLUX, AI Horde",
+    "Page « Autres IA d’images » : choisir une IA, ou une image avec chaque IA pour comparer, avec quotas et vitesse",
+    "Assistant vocal : « fais-le avec Pollinations », « compare toutes les IA », et boutons « Refaire avec une autre IA » ; si Agnes bloque, il propose les autres",
+    "Suivi : nombre d’images par IA aujourd’hui"
+   ]
+  },
+  {
+   "code": 7,
+   "nom": "1.0.7",
+   "date": "17/12/2026",
+   "changements": [
+    "Mises à jour directement dans l’application : liste de ce qui change, barre de progression, vérification du fichier, installation",
+    "Bandeau sur l’accueil quand une nouvelle version existe"
+   ]
+  },
+  {
+   "code": 6,
+   "nom": "1.0.6",
+   "date": "17/12/2026",
+   "changements": [
+    "Studio Clip : une chanson devient un clip vidéo monté en rythme (tempo, passages calmes/forts, scénario IA, images Agnes, paroles à l’écran)",
+    "Page Suivi : quotas en direct, compteurs du jour, meilleures heures pour la vidéo, conseils",
+    "Vidéo : si Agnes est saturé, choix entre réessai automatique, CogVideoX-Flash (Chine, 5/jour) et sites gratuits",
+    "Tutoriel animé accessible depuis l’accueil"
+   ]
+  },
+  {
+   "code": 5,
+   "nom": "1.0.5",
+   "date": "17/12/2026",
+   "changements": [
+    "Page Tutos (9 fiches) et textes prêts à copier pour faire vos tutos vidéo",
+    "Clé Agnes remplie et validée automatiquement dans 54 outils sur 62"
+   ]
+  },
+  {
+   "code": 3,
+   "nom": "1.0.3",
+   "date": "17/12/2026",
+   "changements": [
+    "Première version : 62 outils de Laurent Vo Anh, assistant vocal (micro), clés Agnes, photos, enregistrement dans la galerie"
+   ]
+  }
+ ]
+}
