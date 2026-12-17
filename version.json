@@ -1,11 +1,22 @@
 {
- "code": 17,
- "nom": "1.1.7",
- "date": "2026-12-17T13:03:35.406Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.1.7/IA-gratuite-Singapour-1.1.7.apk",
- "taille": 19001000,
- "sha256": "d809ff2c6c5eb51dc200c2dce5a3ac782a82046e584b35babf8d4078dc6637f2",
+ "code": 18,
+ "nom": "1.1.8",
+ "date": "2026-12-17T13:08:25.645Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.1.8/IA-gratuite-Singapour-1.1.8.apk",
+ "taille": 19008120,
+ "sha256": "933ba927255c0e28ab326d4a60dba8b39f94a17880216d87d2d9d012e65170aa",
  "historique": [
+  {
+   "code": 18,
+   "nom": "1.1.8",
+   "date": "17/12/2026",
+   "changements": [
+    "Votre travail en cours ne se perd plus : l’application rouvre la page où vous étiez, même après l’avoir fermée",
+    "Studio Clip : le clip non terminé se rouvre tout seul (chanson, paroles, réglages, images) ; tout s’enregistre au fur et à mesure ; bouton « 🆕 Nouveau clip » pour repartir à zéro",
+    "Toutes les IA : votre texte et vos réglages restent ; les créations interrompues sont proposées avec « ▶ Reprendre » ; bouton « 🆕 Nouveau »",
+    "Assistant : la conversation reste quand vous revenez ; bouton « 🆕 Nouvelle conversation »"
+   ]
+  },
   {
    "code": 17,
    "nom": "1.1.7",
