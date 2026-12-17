@@ -1,11 +1,19 @@
 {
- "code": 22,
- "nom": "1.3.0",
- "date": "2026-12-17T13:34:08.334Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.3.0/IA-gratuite-Singapour-1.3.0.apk",
- "taille": 19054675,
- "sha256": "dd8b2a63aa1efe041fde76d1ec548ad4c6b9648ccceefd6b37d8d82eefccfe45",
+ "code": 23,
+ "nom": "1.3.1",
+ "date": "2026-12-17T13:50:31.857Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.3.1/IA-gratuite-Singapour-1.3.1.apk",
+ "taille": 19055243,
+ "sha256": "ac82abc3c4ef2c8e4d978af032a6e187d95613ec6a111f4e4d78ca4dee0ec26c",
  "historique": [
+  {
+   "code": 23,
+   "nom": "1.3.1",
+   "date": "17/12/2026",
+   "changements": [
+    "Studio Clip : plus d’images coupées en deux (écran partagé) — chaque plan est une seule scène continue"
+   ]
+  },
   {
    "code": 22,
    "nom": "1.3.0",
