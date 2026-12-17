@@ -1,11 +1,23 @@
 {
- "code": 28,
- "nom": "1.6.0",
- "date": "2026-12-17T17:46:33.378Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.6.0/IA-gratuite-Singapour-1.6.0.apk",
- "taille": 19207830,
- "sha256": "0fa57509ac51075a2d5dce43ca1adc287fca1bd266d9bfbefc70bb9ddd4099b1",
+ "code": 29,
+ "nom": "1.7.0",
+ "date": "2026-12-17T20:50:33.696Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.7.0/IA-gratuite-Singapour-1.7.0.apk",
+ "taille": 19241856,
+ "sha256": "cccf9a29f526ee26d04dbbb6dcdaa1d81b65bfd512dbadc28dea79b79f033039",
  "historique": [
+  {
+   "code": 29,
+   "nom": "1.7.0",
+   "date": "17/12/2026",
+   "changements": [
+    "Limite gratuite : toutes les demandes à Agnes passent par une seule file, espacées ; une demande refusée est gardée avec les mêmes réglages, reprise automatique ou bouton 🔁 Relancer",
+    "200 Artistes : vous choisissez combien d’images, et ce qui reste de votre photo (visage, mouvement, décor) ; les styles sont plus marqués ; les images sont vraiment gardées dans le téléphone",
+    "Votre visage sous tous les angles : profils, trois quarts, d’en bas, d’en haut, créés à partir d’une seule photo (Studio Clip et 200 Artistes)",
+    "Bouton retour : ferme d’abord l’image ou la fenêtre ouverte, puis revient à la page d’avant, au même endroit ; prévient si une création est en cours",
+    "Boutons ⌂ Accueil et 🎤 : déplaçables partout, ils restent où vous les mettez"
+   ]
+  },
   {
    "code": 28,
    "nom": "1.6.0",
