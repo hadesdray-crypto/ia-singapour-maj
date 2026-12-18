@@ -1,11 +1,21 @@
 {
- "code": 34,
- "nom": "1.9.3",
- "date": "2026-12-18T09:03:20.188Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.9.3/IA-gratuite-Singapour-1.9.3.apk",
- "taille": 19334024,
- "sha256": "7fb5b055235e47a9fe03483e9d67186ea5572ae73059e3aec9d55b5d6e38709f",
+ "code": 35,
+ "nom": "1.10.0",
+ "date": "2026-12-18T09:32:34.297Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.10.0/IA-gratuite-Singapour-1.10.0.apk",
+ "taille": 19378448,
+ "sha256": "174a737790dca600438b2005f55392e88892cd9f3b873d99796691219a17c193",
  "historique": [
+  {
+   "code": 35,
+   "nom": "1.10.0",
+   "date": "18/12/2026",
+   "changements": [
+    "Nouvel outil « Créer un GIF » : Agnes crée toutes les images une par une, l'application les vérifie, refait les ratées et les enchaîne en GIF ou en vidéo",
+    "Animation rapide sans IA (zoom, balancement, respiration…)",
+    "Studio Clip : son relancé tout seul, paroles Gemini avec nouveaux essais"
+   ]
+  },
   {
    "code": 34,
    "nom": "1.9.3",
