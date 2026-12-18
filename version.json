@@ -1,11 +1,21 @@
 {
- "code": 33,
- "nom": "1.9.2",
- "date": "2026-12-18T08:39:03.288Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.9.2/IA-gratuite-Singapour-1.9.2.apk",
- "taille": 19331524,
- "sha256": "b630fa7d698f616e9253ddc394c263a9aba4c5cf887f088b20ca4babe3191106",
+ "code": 34,
+ "nom": "1.9.3",
+ "date": "2026-12-18T09:03:20.188Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.9.3/IA-gratuite-Singapour-1.9.3.apk",
+ "taille": 19334024,
+ "sha256": "7fb5b055235e47a9fe03483e9d67186ea5572ae73059e3aec9d55b5d6e38709f",
  "historique": [
+  {
+   "code": 34,
+   "nom": "1.9.3",
+   "date": "18/12/2026",
+   "changements": [
+    "Studio Clip : si le son du téléphone se bloque, l'application le relance toute seule et le clip repart",
+    "Paroles automatiques : si Gemini est surchargé, essai des autres modèles puis nouvel essai tout seul",
+    "Mes visages : recadrage, tête de dos et corps entier (6 poses), avec vos propres photos"
+   ]
+  },
   {
    "code": 33,
    "nom": "1.9.2",
