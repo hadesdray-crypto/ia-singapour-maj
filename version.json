@@ -1,11 +1,20 @@
 {
- "code": 47,
- "nom": "1.11.4",
- "date": "2026-12-18T11:44:33.269Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.11.4/IA-gratuite-Singapour-1.11.4.apk",
- "taille": 19397624,
- "sha256": "f9821a39a41aa68d5bae1dd0575fe7cfd0168d458fe1b37069e64fbdef162c83",
+ "code": 48,
+ "nom": "1.11.5",
+ "date": "2026-12-18T16:23:35.737Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.11.5/IA-gratuite-Singapour-1.11.5.apk",
+ "taille": 19403608,
+ "sha256": "d5fca71d2421caebdab4eae32c7bf60e6bcf0c155251382cac101ba5fb90c955",
  "historique": [
+  {
+   "code": 48,
+   "nom": "1.11.5",
+   "date": "18/12/2026",
+   "changements": [
+    "Toutes les IA gratuites : touchez une image pour l'ouvrir en grand et l'enregistrer dans la galerie",
+    "L'enregistrement garde maintenant l'image affichée, avec le bon format (PNG, JPEG, WebP), et dit clairement s'il a réussi"
+   ]
+  },
   {
    "code": 47,
    "nom": "1.11.4",
