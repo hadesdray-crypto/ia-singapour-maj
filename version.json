@@ -1,11 +1,20 @@
 {
- "code": 40,
- "nom": "1.10.5",
- "date": "2026-12-18T10:32:58.480Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.10.5/IA-gratuite-Singapour-1.10.5.apk",
- "taille": 19381704,
- "sha256": "5a1c47696228e2e16f7f00a53fb3c8928bb00abb10b82e529e0b12920e73dbad",
+ "code": 41,
+ "nom": "1.10.6",
+ "date": "2026-12-18T10:33:57.915Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.10.6/IA-gratuite-Singapour-1.10.6.apk",
+ "taille": 19381684,
+ "sha256": "ddcac62ad7f551ef88e72501177ae11020d5440fdae405a0a5456dd2c145772c",
  "historique": [
+  {
+   "code": 41,
+   "nom": "1.10.6",
+   "date": "18/12/2026",
+   "changements": [
+    "Les mises à jour sont cherchées à chaque ouverture de l'application",
+    "Bouton « Aucun filtre (personnages inventés) » dans les Paramètres et dans la barre en haut de chaque outil"
+   ]
+  },
   {
    "code": 40,
    "nom": "1.10.5",
