@@ -1,11 +1,21 @@
 {
- "code": 43,
- "nom": "1.11.0",
- "date": "2026-12-18T11:05:51.378Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.11.0/IA-gratuite-Singapour-1.11.0.apk",
- "taille": 19389336,
- "sha256": "6ebfb4939512ea07361a027c8af984a261abe146a34a6fe5e6e496b1d4ed958e",
+ "code": 44,
+ "nom": "1.11.1",
+ "date": "2026-12-18T11:16:40.598Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.11.1/IA-gratuite-Singapour-1.11.1.apk",
+ "taille": 19391448,
+ "sha256": "5e7fdc8fe0898ab48ef0eec9bfce24539f6a0eed49e97f641182e79beed00add",
  "historique": [
+  {
+   "code": 44,
+   "nom": "1.11.1",
+   "date": "18/12/2026",
+   "changements": [
+    "Tous les outils : les consignes « tous habillés », « pas de nudité », « pas de peau nue » écrites dans les outils d'origine sont retirées avant l'envoi",
+    "Vidéo Kandinsky : censure non demandée par l'application",
+    "Vêtements : torse nu, maillot, peaux de bêtes suivent la scène"
+   ]
+  },
   {
    "code": 43,
    "nom": "1.11.0",
