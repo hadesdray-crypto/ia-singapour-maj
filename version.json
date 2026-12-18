@@ -1,11 +1,20 @@
 {
- "code": 37,
- "nom": "1.10.2",
- "date": "2026-12-18T09:47:20.765Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.10.2/IA-gratuite-Singapour-1.10.2.apk",
- "taille": 19379240,
- "sha256": "df6016dedfb7f79c6bc58e6a961d7742ba14f6256064e5a9405978f7ade08be4",
+ "code": 38,
+ "nom": "1.10.3",
+ "date": "2026-12-18T10:12:36.830Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.10.3/IA-gratuite-Singapour-1.10.3.apk",
+ "taille": 19380648,
+ "sha256": "ba6516a3085bd131853091f2c012f8ef0ba944dfab73e9c4cf1ec95d8dee22ba",
  "historique": [
+  {
+   "code": 38,
+   "nom": "1.10.3",
+   "date": "18/12/2026",
+   "changements": [
+    "Mes visages : un seul bouton « Aucun filtre : personnages inventés », valable dans tous les outils",
+    "Préhistoire, plage, piscine : plus de blocage à tort, avec ou sans enfants"
+   ]
+  },
   {
    "code": 37,
    "nom": "1.10.2",
