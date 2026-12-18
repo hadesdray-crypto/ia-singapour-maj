@@ -1,11 +1,20 @@
 {
- "code": 36,
- "nom": "1.10.1",
- "date": "2026-12-18T09:40:12.310Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.10.1/IA-gratuite-Singapour-1.10.1.apk",
- "taille": 19378904,
- "sha256": "9489ba64621c2da25ee3dccb47acd850782fca2fbf1af1842b6cde58600047dc",
+ "code": 37,
+ "nom": "1.10.2",
+ "date": "2026-12-18T09:47:20.765Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.10.2/IA-gratuite-Singapour-1.10.2.apk",
+ "taille": 19379240,
+ "sha256": "df6016dedfb7f79c6bc58e6a961d7742ba14f6256064e5a9405978f7ade08be4",
  "historique": [
+  {
+   "code": 37,
+   "nom": "1.10.2",
+   "date": "18/12/2026",
+   "changements": [
+    "Mes visages : plage, piscine, torse nu, pieds nus et costumes légers ne sont plus bloqués à tort",
+    "Créer un GIF : images créées une par une par Agnes, vérifiées, puis enchaînées en GIF ou en vidéo"
+   ]
+  },
   {
    "code": 36,
    "nom": "1.10.1",
