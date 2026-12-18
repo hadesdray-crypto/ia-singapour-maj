@@ -1,11 +1,21 @@
 {
- "code": 32,
- "nom": "1.9.1",
- "date": "2026-12-18T08:34:47.660Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.9.1/IA-gratuite-Singapour-1.9.1.apk",
- "taille": 19330356,
- "sha256": "ba374be064f95a7f0fd36c2ffdf79b400c21e54f644e7432b8c9d8153a16d7c4",
+ "code": 33,
+ "nom": "1.9.2",
+ "date": "2026-12-18T08:39:03.288Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.9.2/IA-gratuite-Singapour-1.9.2.apk",
+ "taille": 19331524,
+ "sha256": "b630fa7d698f616e9253ddc394c263a9aba4c5cf887f088b20ca4babe3191106",
  "historique": [
+  {
+   "code": 33,
+   "nom": "1.9.2",
+   "date": "18/12/2026",
+   "changements": [
+    "Mes visages : recadrer une photo pour ne garder qu'un seul visage",
+    "Fiche personnage : tête de dos et corps entier (de face, de dos, de profil, bras levés, vu d'en dessous), créés par Agnes ou avec vos propres photos",
+    "Plans de dos : la vue de dos sert de modèle"
+   ]
+  },
   {
    "code": 32,
    "nom": "1.9.1",
