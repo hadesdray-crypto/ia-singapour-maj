@@ -1,11 +1,20 @@
 {
- "code": 48,
- "nom": "1.11.5",
- "date": "2026-12-18T16:23:35.737Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.11.5/IA-gratuite-Singapour-1.11.5.apk",
- "taille": 19403608,
- "sha256": "d5fca71d2421caebdab4eae32c7bf60e6bcf0c155251382cac101ba5fb90c955",
+ "code": 49,
+ "nom": "1.12.0",
+ "date": "2026-12-18T23:21:38.132Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.12.0/IA-gratuite-Singapour-1.12.0.apk",
+ "taille": 19421260,
+ "sha256": "b37fb6b89b7a8cdec73e654e4283ec92df4ae534fddca977941030db345a1af8",
  "historique": [
+  {
+   "code": 49,
+   "nom": "1.12.0",
+   "date": "19/12/2026",
+   "changements": [
+    "Enregistrement des images : vous choisissez le format (d'origine, PNG, JPEG ou WebP) et l'endroit (galerie, Téléchargements ou un dossier de votre choix)",
+    "Ce choix est proposé partout dans l'application, y compris sur les boutons « Télécharger » des outils ; le dernier choix est retenu"
+   ]
+  },
   {
    "code": 48,
    "nom": "1.11.5",
