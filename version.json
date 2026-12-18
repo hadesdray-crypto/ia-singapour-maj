@@ -1,11 +1,20 @@
 {
- "code": 35,
- "nom": "1.10.0",
- "date": "2026-12-18T09:32:34.297Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.10.0/IA-gratuite-Singapour-1.10.0.apk",
- "taille": 19378448,
- "sha256": "174a737790dca600438b2005f55392e88892cd9f3b873d99796691219a17c193",
+ "code": 36,
+ "nom": "1.10.1",
+ "date": "2026-12-18T09:40:12.310Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.10.1/IA-gratuite-Singapour-1.10.1.apk",
+ "taille": 19378904,
+ "sha256": "9489ba64621c2da25ee3dccb47acd850782fca2fbf1af1842b6cde58600047dc",
  "historique": [
+  {
+   "code": 36,
+   "nom": "1.10.1",
+   "date": "18/12/2026",
+   "changements": [
+    "Créer un GIF : plus de blocage général ; une seule règle, jamais une vraie personne dans une image dénudée",
+    "Nouvel outil « Créer un GIF » : images créées une par une par Agnes, vérifiées, puis enchaînées en GIF ou en vidéo"
+   ]
+  },
   {
    "code": 35,
    "nom": "1.10.0",
