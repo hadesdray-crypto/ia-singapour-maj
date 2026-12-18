@@ -1,11 +1,21 @@
 {
- "code": 42,
- "nom": "1.10.7",
- "date": "2026-12-18T10:36:42.844Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.10.7/IA-gratuite-Singapour-1.10.7.apk",
- "taille": 19381744,
- "sha256": "cf9c52c03139f6e2553b5eb01b098e9512156f597402af9e84f7a843d244684a",
+ "code": 43,
+ "nom": "1.11.0",
+ "date": "2026-12-18T11:05:51.378Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.11.0/IA-gratuite-Singapour-1.11.0.apk",
+ "taille": 19389336,
+ "sha256": "6ebfb4939512ea07361a027c8af984a261abe146a34a6fe5e6e496b1d4ed958e",
  "historique": [
+  {
+   "code": 43,
+   "nom": "1.11.0",
+   "date": "18/12/2026",
+   "changements": [
+    "Plusieurs visages : les vêtements suivent enfin la scène (torse nu, peaux de bêtes), plus de « tous habillés » ajouté d'office",
+    "Nouvelle option « Transformer les visages » : homme des cavernes, Hulk, zombie, elfe, vampire, super-héros, cyborg, vieilli, ou un personnage que vous écrivez",
+    "Accueil : bouton « Arrêter la création » dans la discussion, et le mot « arrête » ou « stop »"
+   ]
+  },
   {
    "code": 42,
    "nom": "1.10.7",
