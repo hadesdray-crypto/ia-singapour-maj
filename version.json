@@ -1,11 +1,20 @@
 {
- "code": 44,
- "nom": "1.11.1",
- "date": "2026-12-18T11:16:40.598Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.11.1/IA-gratuite-Singapour-1.11.1.apk",
- "taille": 19391448,
- "sha256": "5e7fdc8fe0898ab48ef0eec9bfce24539f6a0eed49e97f641182e79beed00add",
+ "code": 45,
+ "nom": "1.11.2",
+ "date": "2026-12-18T11:24:40.444Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.11.2/IA-gratuite-Singapour-1.11.2.apk",
+ "taille": 19393332,
+ "sha256": "ae750f73e19f3765af3eed39c2210636cc52c81340da60b9d3522e477d643bba",
  "historique": [
+  {
+   "code": 45,
+   "nom": "1.11.2",
+   "date": "18/12/2026",
+   "changements": [
+    "Nouveau choix « Public : Adulte / Famille » dans les Paramètres et dans la barre du haut, valable dans tous les outils",
+    "Adulte : aucune consigne de tenue ou de contenu n'est gardée ; Famille : les outils gardent leurs consignes d'origine"
+   ]
+  },
   {
    "code": 44,
    "nom": "1.11.1",
