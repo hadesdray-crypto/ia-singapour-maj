@@ -1,11 +1,19 @@
 {
- "code": 45,
- "nom": "1.11.2",
- "date": "2026-12-18T11:24:40.444Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.11.2/IA-gratuite-Singapour-1.11.2.apk",
- "taille": 19393332,
- "sha256": "ae750f73e19f3765af3eed39c2210636cc52c81340da60b9d3522e477d643bba",
+ "code": 46,
+ "nom": "1.11.3",
+ "date": "2026-12-18T11:38:19.869Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.11.3/IA-gratuite-Singapour-1.11.3.apk",
+ "taille": 19396152,
+ "sha256": "098b6b529bf1e1669585bcac1819823f9be94867282419a48df7e59b29ba9f87",
  "historique": [
+  {
+   "code": 46,
+   "nom": "1.11.3",
+   "date": "18/12/2026",
+   "changements": [
+    "Discussion de l'accueil : le bouton photo accepte jusqu'à 10 photos, une personne par photo, toutes mises dans l'image"
+   ]
+  },
   {
    "code": 45,
    "nom": "1.11.2",
