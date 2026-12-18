@@ -1,11 +1,20 @@
 {
- "code": 46,
- "nom": "1.11.3",
- "date": "2026-12-18T11:38:19.869Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.11.3/IA-gratuite-Singapour-1.11.3.apk",
- "taille": 19396152,
- "sha256": "098b6b529bf1e1669585bcac1819823f9be94867282419a48df7e59b29ba9f87",
+ "code": 47,
+ "nom": "1.11.4",
+ "date": "2026-12-18T11:44:33.269Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.11.4/IA-gratuite-Singapour-1.11.4.apk",
+ "taille": 19397624,
+ "sha256": "f9821a39a41aa68d5bae1dd0575fe7cfd0168d458fe1b37069e64fbdef162c83",
  "historique": [
+  {
+   "code": 47,
+   "nom": "1.11.4",
+   "date": "18/12/2026",
+   "changements": [
+    "Tenue : les vêtements de la photo ne sont plus gardés ; la tenue demandée est respectée (maillot de bain = torse nu pour un homme)",
+    "Discussion : l'écran se déplace librement de haut en bas, même pendant la réflexion de l'IA"
+   ]
+  },
   {
    "code": 46,
    "nom": "1.11.3",
