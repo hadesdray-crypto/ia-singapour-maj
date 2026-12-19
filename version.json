@@ -1,11 +1,21 @@
 {
- "code": 50,
- "nom": "1.12.1",
- "date": "2026-12-19T00:03:17.432Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.12.1/IA-gratuite-Singapour-1.12.1.apk",
- "taille": 19422800,
- "sha256": "559c9758a936b41c18543981e97498abe1fbd8b725f11285a2d544435cb87b9c",
+ "code": 51,
+ "nom": "1.12.2",
+ "date": "2026-12-19T02:04:21.839Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.12.2/IA-gratuite-Singapour-1.12.2.apk",
+ "taille": 19431148,
+ "sha256": "32495309581991a7d3bac9e02964e5631727bed29e34fb1006bc3d10d32aee91",
  "historique": [
+  {
+   "code": 51,
+   "nom": "1.12.2",
+   "date": "19/12/2026",
+   "changements": [
+    "Créer un GIF : chaque image est maintenant faite à partir de celle d'avant, avec un petit changement, pour que les images se suivent",
+    "Créer un GIF : seule la partie qui bouge change ; tout le reste est repris de l'image de départ, point par point",
+    "Créer un GIF : une image où Agnes a zoomé ou décalé toute la scène est refaite au lieu d'être gardée, et les couleurs ne dérivent plus d'image en image"
+   ]
+  },
   {
    "code": 50,
    "nom": "1.12.1",
