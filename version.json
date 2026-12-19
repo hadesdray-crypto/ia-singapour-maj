@@ -1,11 +1,21 @@
 {
- "code": 52,
- "nom": "1.13.0",
- "date": "2026-12-19T09:30:48.154Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.13.0/IA-gratuite-Singapour-1.13.0.apk",
- "taille": 19469656,
- "sha256": "17888c49d15410886eb3b61d96f7cfe2e90b10ca8c2c22e96fbe3e13d73ddcac",
+ "code": 53,
+ "nom": "1.14.0",
+ "date": "2026-12-19T17:32:21.514Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.14.0/IA-gratuite-Singapour-1.14.0.apk",
+ "taille": 19474872,
+ "sha256": "b792531d744f71d0515b48a240d5b43a2ef040f597b17ed91ac34b83b20bccdb",
  "historique": [
+  {
+   "code": 53,
+   "nom": "1.14.0",
+   "date": "19/12/2026",
+   "changements": [
+    "Morphing : nouveau réglage « Ordre de la transformation » — tout en même temps, du haut vers le bas (les cheveux d'abord), du bas vers le haut, le visage d'abord, le contour d'abord, de gauche à droite ou de droite à gauche",
+    "Morphing : nouveau réglage « Enchaînement » (doux ou marqué) pour choisir si les endroits changent presque ensemble ou l'un après l'autre",
+    "Morphing : « Passage des couleurs » propose maintenant « Très bref » (choix par défaut, presque aucun fondu) et « Aucun fondu : déformation seule »"
+   ]
+  },
   {
    "code": 52,
    "nom": "1.13.0",
