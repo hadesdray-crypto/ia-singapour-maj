@@ -1,11 +1,22 @@
 {
- "code": 53,
- "nom": "1.14.0",
- "date": "2026-12-19T17:32:21.514Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.14.0/IA-gratuite-Singapour-1.14.0.apk",
- "taille": 19474872,
- "sha256": "b792531d744f71d0515b48a240d5b43a2ef040f597b17ed91ac34b83b20bccdb",
+ "code": 54,
+ "nom": "1.15.0",
+ "date": "2026-12-19T20:10:45.229Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.15.0/IA-gratuite-Singapour-1.15.0.apk",
+ "taille": 19485480,
+ "sha256": "a6eb8463fc380487c7d889d8534c6fb68e8e12436763426ff1e131957a54bc57",
  "historique": [
+  {
+   "code": 54,
+   "nom": "1.15.0",
+   "date": "19/12/2026",
+   "changements": [
+    "Nouvel accueil, moins chargé : 8 grandes catégories (Images, GIF et morphing, Vidéos et clips, Films et BD, Actualités, Texte, Mes projets, IA et quotas) au lieu d'une longue liste",
+    "Chaque catégorie ouvre son menu, rangé en sous-menus qui s'ouvrent et se ferment ; tous les outils d'avant sont toujours là, ainsi que les anciennes versions",
+    "Bouton « ‹ Retour » partout : en haut de chaque menu, et dans la pastille de chaque outil ; on revient au menu d'où l'on venait, avec le même sous-menu ouvert",
+    "La discussion avec l'IA tient dans un cadre court sur l'accueil et passe en plein écran dès qu'on lui parle ; la recherche trouve un outil dans toutes les catégories"
+   ]
+  },
   {
    "code": 53,
    "nom": "1.14.0",
