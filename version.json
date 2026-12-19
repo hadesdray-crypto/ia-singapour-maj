@@ -1,11 +1,20 @@
 {
- "code": 49,
- "nom": "1.12.0",
- "date": "2026-12-18T23:21:38.132Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.12.0/IA-gratuite-Singapour-1.12.0.apk",
- "taille": 19421260,
- "sha256": "b37fb6b89b7a8cdec73e654e4283ec92df4ae534fddca977941030db345a1af8",
+ "code": 50,
+ "nom": "1.12.1",
+ "date": "2026-12-19T00:03:17.432Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.12.1/IA-gratuite-Singapour-1.12.1.apk",
+ "taille": 19422800,
+ "sha256": "559c9758a936b41c18543981e97498abe1fbd8b725f11285a2d544435cb87b9c",
  "historique": [
+  {
+   "code": 50,
+   "nom": "1.12.1",
+   "date": "19/12/2026",
+   "changements": [
+    "Style Forge et les outils du même genre : le téléchargement d'une image et le bouton « Tout » passent maintenant par le choix du format et du dossier, sans ouvrir le navigateur du téléphone",
+    "Une série d'images téléchargées d'un coup ne pose qu'une seule question"
+   ]
+  },
   {
    "code": 49,
    "nom": "1.12.0",
