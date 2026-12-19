@@ -1,11 +1,21 @@
 {
- "code": 51,
- "nom": "1.12.2",
- "date": "2026-12-19T02:04:21.839Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.12.2/IA-gratuite-Singapour-1.12.2.apk",
- "taille": 19431148,
- "sha256": "32495309581991a7d3bac9e02964e5631727bed29e34fb1006bc3d10d32aee91",
+ "code": 52,
+ "nom": "1.13.0",
+ "date": "2026-12-19T09:30:48.154Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.13.0/IA-gratuite-Singapour-1.13.0.apk",
+ "taille": 19469656,
+ "sha256": "17888c49d15410886eb3b61d96f7cfe2e90b10ca8c2c22e96fbe3e13d73ddcac",
  "historique": [
+  {
+   "code": 52,
+   "nom": "1.13.0",
+   "date": "19/12/2026",
+   "changements": [
+    "Nouvelle section Morphing (accueil, ou « Créer un GIF ») : une image se déforme peu à peu jusqu’à en devenir une autre, puis GIF ou petite vidéo",
+    "Morphing : trois façons au choix — repères trouvés par Agnes, repères posés au doigt (sans IA), ou déformation avec des images intermédiaires dessinées par Agnes",
+    "Morphing : les repères se corrigent au doigt avec une loupe, et un bouton montre l’image du milieu pour vérifier"
+   ]
+  },
   {
    "code": 51,
    "nom": "1.12.2",
