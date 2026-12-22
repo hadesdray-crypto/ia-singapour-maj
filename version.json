@@ -1,11 +1,23 @@
 {
- "code": 54,
- "nom": "1.15.0",
- "date": "2026-12-19T20:10:45.229Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.15.0/IA-gratuite-Singapour-1.15.0.apk",
- "taille": 19485480,
- "sha256": "a6eb8463fc380487c7d889d8534c6fb68e8e12436763426ff1e131957a54bc57",
+ "code": 55,
+ "nom": "1.16.0",
+ "date": "2026-12-22T14:47:21.132Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.16.0/IA-gratuite-Singapour-1.16.0.apk",
+ "taille": 19194463,
+ "sha256": "b0a4aad149a1cbeaf39cb866db2b1ee381f5546e9fc03fe81d509c911f2cbae9",
  "historique": [
+  {
+   "code": 55,
+   "nom": "1.16.0",
+   "date": "22/12/2026",
+   "changements": [
+    "Vidéos fabriquées par vos PC : une fois le code d'association saisi (Paramètres → Mes PC), toutes les vidéos de l'application sont faites par votre PC ROG ou votre PC fixe au lieu d'Internet — Production, Studio Clip, discussion de l'accueil et outils vidéo",
+    "Nouveau réglage « Vidéos fabriquées par » (Paramètres et Production) : automatique (le ROG s'il est allumé, sinon le PC fixe), PC ROG, PC fixe ou Internet",
+    "Le code d'association des PC s'enregistre enfin : il n'était pas gardé dans la version précédente",
+    "Production : les vidéos se font une par une sur vos PC, à toute heure ; si vous fermez l'application, la vidéo en cours continue sur le PC et elle est retrouvée à la reprise",
+    "Corrections de stabilité (montage du film, Mes projets, bouton retour, clé Agnes, zoom dans les outils)"
+   ]
+  },
   {
    "code": 54,
    "nom": "1.15.0",
