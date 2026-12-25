@@ -1,11 +1,27 @@
 {
- "code": 55,
- "nom": "1.16.0",
- "date": "2026-12-22T14:47:21.132Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.16.0/IA-gratuite-Singapour-1.16.0.apk",
- "taille": 19194463,
- "sha256": "b0a4aad149a1cbeaf39cb866db2b1ee381f5546e9fc03fe81d509c911f2cbae9",
+ "code": 63,
+ "nom": "1.24.0",
+ "date": "2026-12-25T04:52:52.018Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.24.0/IA-gratuite-Singapour-1.24.0.apk",
+ "taille": 51344032,
+ "sha256": "f1e721d1183fe91e09e942ed0d35124b910e24a26641f3d14022fbb37348a3ef",
  "historique": [
+  {
+   "code": 63,
+   "nom": "1.24.0",
+   "date": "25/12/2026",
+   "changements": [
+    "L'application s'appelle maintenant SCG IA4 : nouvel accueil avec l'œil animé, visuel noir et rouge rafraîchi",
+    "Nouveau : Montage photo. Touchez une personne, un visage, un objet ou un bâtiment pour le détourer, même sans Internet. Plusieurs personnages à la fois, pinceaux, tracés, baguette, contour réglable, stylet Samsung",
+    "Montage photo : la lumière, les ombres et l'ambiance s'accordent toutes seules au décor",
+    "Mélanger des images : les vrais personnages sont gardés dans leur position, seul le décor change si vous le voulez",
+    "Nouveau : page Chansons (faites par votre PC ROG) : améliorer, prolonger, refaire un passage, air fredonné",
+    "Vieillir ou rajeunir une personne, film d'une vie, visage qui chante, taille et carrure des personnages",
+    "Bandes dessinées : BD longue avec scénario, livre à imprimer, BD animée avec musique",
+    "Studio Clip refait : plans courts et variés, storyboard à valider, images et vidéos libres",
+    "Vidéos : choix entre votre PC ROG et Internet à chaque demande"
+   ]
+  },
   {
    "code": 55,
    "nom": "1.16.0",
