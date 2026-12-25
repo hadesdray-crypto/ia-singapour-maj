@@ -1,11 +1,20 @@
 {
- "code": 63,
- "nom": "1.24.0",
- "date": "2026-12-25T04:52:52.018Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.24.0/IA-gratuite-Singapour-1.24.0.apk",
- "taille": 51344032,
- "sha256": "f1e721d1183fe91e09e942ed0d35124b910e24a26641f3d14022fbb37348a3ef",
+ "code": 64,
+ "nom": "1.25.0",
+ "date": "2026-12-25T10:35:29.485Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.25.0/IA-gratuite-Singapour-1.25.0.apk",
+ "taille": 64043897,
+ "sha256": "ff285d6e97156e93ee4938fdad5cfa1060473888cab846e681e685d461256ca6",
  "historique": [
+  {
+   "code": 64,
+   "nom": "1.25.0",
+   "date": "25/12/2026",
+   "changements": [
+    "Montage photo : détourage beaucoup plus rapide. La photo est analysée une seule fois à l'ouverture, puis chaque toucher répond bien plus vite",
+    "Le détourage utilise directement le processeur du téléphone, toujours sans Internet ; un second moteur prend le relais tout seul si besoin"
+   ]
+  },
   {
    "code": 63,
    "nom": "1.24.0",
