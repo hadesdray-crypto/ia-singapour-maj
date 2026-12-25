@@ -1,11 +1,23 @@
 {
- "code": 65,
- "nom": "1.26.0",
- "date": "2026-12-25T15:45:17.055Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.26.0/IA-gratuite-Singapour-1.26.0.apk",
- "taille": 71338961,
- "sha256": "5afaeeee0ad938bfbb56d552ae3f7e27cc45cbe3a6d6316072c93818c6083354",
+ "code": 66,
+ "nom": "1.27.0",
+ "date": "2026-12-25T21:33:45.384Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.27.0/IA-gratuite-Singapour-1.27.0.apk",
+ "taille": 71558973,
+ "sha256": "a2d9ee66c2dc0b2875094e21521855a389d0f5cfebf1b1bc5609fc93016a8c82",
  "historique": [
+  {
+   "code": 66,
+   "nom": "1.27.0",
+   "date": "25/12/2026",
+   "changements": [
+    "Nouveau : le réalisateur. Un personnage qui t'accompagne dans toutes les pages et tous les outils, explique simplement et donne les vraies règles du métier, en plus de l'œil rouge",
+    "Il suit tous les projets, même ceux qui ne sont pas dans Mes projets : demande-lui « c'est quoi mon dernier projet ? »",
+    "Ça ne marche pas ? Dis-le-lui : il cherche pourquoi, propose un remède que tu acceptes ou non, rend compte et note le problème dans son carnet, à partager",
+    "Réglages : vitesse de la voix à la molette, accompagnement (jamais, un peu, régulièrement, tout le temps), explications à chaque fois, la première fois ou jamais, taille, casquette, gants",
+    "Sa vraie voix à l'accent italien s'installe une seule fois (63 Mo, Wi-Fi conseillé) ; en attendant il utilise celle du téléphone"
+   ]
+  },
   {
    "code": 65,
    "nom": "1.26.0",
