@@ -1,11 +1,24 @@
 {
- "code": 66,
- "nom": "1.27.0",
- "date": "2026-12-25T21:33:45.384Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.27.0/IA-gratuite-Singapour-1.27.0.apk",
- "taille": 71558973,
- "sha256": "a2d9ee66c2dc0b2875094e21521855a389d0f5cfebf1b1bc5609fc93016a8c82",
+ "code": 67,
+ "nom": "1.28.0",
+ "date": "2026-12-25T23:20:38.801Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.28.0/IA-gratuite-Singapour-1.28.0.apk",
+ "taille": 71634708,
+ "sha256": "1a487d2457d22461cef066260787be62685e802f0450681f143031612131e476",
  "historique": [
+  {
+   "code": 67,
+   "nom": "1.28.0",
+   "date": "26/12/2026",
+   "changements": [
+    "Un sablier qui tourne partout, avec le temps passé et le temps restant estimé",
+    "Les 62 outils plus clairs : un vrai nom, une phrase simple, les étapes, un gros bouton ; l'ancien nom reste écrit et se retrouve à la recherche",
+    "Même présentation pour tous : retour, accueil et dictée en haut ; clés, journal et options rares dans « Réglages avancés »",
+    "Les outils presque identiques réunis en une seule carte, avec un bouton par version",
+    "Images : ❤️ J'aime, l'application retient vos goûts ; 🎯 4 essais, l'IA garde le meilleur",
+    "Paramètres : « Outils simplifiés » pour retrouver l'écran d'origine"
+   ]
+  },
   {
    "code": 66,
    "nom": "1.27.0",
