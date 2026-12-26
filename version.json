@@ -1,11 +1,26 @@
 {
- "code": 67,
- "nom": "1.28.0",
- "date": "2026-12-25T23:20:38.801Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.28.0/IA-gratuite-Singapour-1.28.0.apk",
- "taille": 71634708,
- "sha256": "1a487d2457d22461cef066260787be62685e802f0450681f143031612131e476",
+ "code": 68,
+ "nom": "1.29.0",
+ "date": "2026-12-26T23:02:08.680Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.29.0/IA-gratuite-Singapour-1.29.0.apk",
+ "taille": 73820044,
+ "sha256": "cd642d047885d198d8e8f60d1dcf8079ab39a47eaa317df837990f5a256a9050",
  "historique": [
+  {
+   "code": 68,
+   "nom": "1.29.0",
+   "date": "27/12/2026",
+   "changements": [
+    "Univers permanents : chaque BD finie garde son monde, ses règles, ses personnages et son style pour les tomes suivants",
+    "Saisons et tomes : l’IA prépare une saison, un bouton crée le tome suivant",
+    "Bestiaire d’aliens : 24 espèces dessinées, et les vôtres par texte ou par image",
+    "BD façon Sillage plus lumineuse, avec des peuples et des technologies variés",
+    "Bibliothèque : touchez un livre, il sort de l’étagère et s’ouvre",
+    "BD parlée : le personnage raconte, chacun a sa voix, les pages tournent seules",
+    "Combats réglables, tirs et impacts calculés ; armée et second autour du héros",
+    "La BD s’enregistre en 8 formats de lecture"
+   ]
+  },
   {
    "code": 67,
    "nom": "1.28.0",
