@@ -1,11 +1,28 @@
 {
- "code": 74,
- "nom": "1.34.0",
- "date": "2026-12-28T17:32:01.153Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.34.0/IA-gratuite-Singapour-1.34.0.apk",
- "taille": 75179053,
- "sha256": "7356df3aeb9de130670af613239833d5ef88a0f194216d1a86966fe41d478f6a",
+ "code": 75,
+ "nom": "1.35.0",
+ "date": "2026-12-28T18:56:16.042Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.35.0/IA-gratuite-Singapour-1.35.0.apk",
+ "taille": 75247129,
+ "sha256": "0f24a4e00495f2b24dba29a77f443371f9f3f7dcfdd4dbc69ac3c4aa68d7e3aa",
  "historique": [
+  {
+   "code": 75,
+   "nom": "1.35.0",
+   "date": "28/12/2026",
+   "changements": [
+    "Photo de groupe : « Garder les vraies personnes ». Elles sont découpées dans ta photo d’origine, à sa vraie taille, et seul le décor change. Les visages restent ceux de la photo.",
+    "Essais de BD : tu choisis un genre (l’enfant et son animal, l’animal paresseux, l’écolier…), l’essai se fait tout seul, il est noté, tu gardes ou tu corriges. Une série gardée revient avec les mêmes réglages, les mêmes personnages et les mêmes portraits.",
+    "Accueil en trois blocs bien séparés : l’IA à l’œil rouge, Samy, et tous les outils.",
+    "Samy dit d’abord où on est et ce qu’on peut y faire. Il précise si on reprend un projet ou si on en commence un, à voix haute et par écrit.",
+    "Partout : une phrase pour aller vite, ou tout détailler. Le projet laissé ailleurs est mis de côté et se retrouve d’un toucher.",
+    "On voit en grand si Samy écoute, réfléchit, parle, ou si son micro est coupé. Le téléphone vibre quand il commence et quand il arrête d’écouter.",
+    "Samy a un accent américain. Quand tout est prêt, il sort son porte-voix : Action ! À la fin, il montre le résultat.",
+    "Musique : un petit lecteur sur une ligne, avec précédent, lecture, pause, arrêt, suivant et vitesse.",
+    "Menu de Samy plus simple, et raccourcis flottants repliés dans un seul petit bouton.",
+    "Portraits de BD : un seul personnage par portrait, vérifié. Montage photo : images plus grandes sur les téléphones puissants."
+   ]
+  },
   {
    "code": 74,
    "nom": "1.34.0",
