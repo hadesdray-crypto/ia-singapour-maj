@@ -1,11 +1,25 @@
 {
- "code": 68,
- "nom": "1.29.0",
- "date": "2026-12-26T23:02:08.680Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.29.0/IA-gratuite-Singapour-1.29.0.apk",
- "taille": 73820044,
- "sha256": "cd642d047885d198d8e8f60d1dcf8079ab39a47eaa317df837990f5a256a9050",
+ "code": 69,
+ "nom": "1.30.0",
+ "date": "2026-12-28T04:37:00.948Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.30.0/IA-gratuite-Singapour-1.30.0.apk",
+ "taille": 74636303,
+ "sha256": "868e3ffaa9350df66b504c81259dfa0bdddd2e706a4317b9a75859b05b676703",
  "historique": [
+  {
+   "code": 69,
+   "nom": "1.30.0",
+   "date": "28/12/2026",
+   "changements": [
+    "Mode BD pour les enfants : trois choix en images, une BD drôle et courte, lue à voix haute. Un code protège la sortie.",
+    "BD : une barre d’étapes pour aller et venir partout, un retour arrière qui revient vraiment en arrière et garde vos changements, et Annuler / Rétablir dans l’éditeur de case.",
+    "BD : les dialogues sont réécrits comme par un scénariste. Blagues et chutes sont préparées avant l’écriture, puis chaque réplique est relue, et chaque dessin est accordé à ce que disent les personnages.",
+    "Images de vos PC : deux demandes identiques donnent maintenant deux images différentes.",
+    "Vidéos des IA en ligne : elles sont contrôlées avant d’être montrées.",
+    "GIF et photos de groupe : gardés dans « Mes projets » et rouvrables.",
+    "Images gratuites en ligne : l’appli attend son tour et réessaie au lieu d’échouer."
+   ]
+  },
   {
    "code": 68,
    "nom": "1.29.0",
