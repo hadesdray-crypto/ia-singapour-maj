@@ -1,11 +1,26 @@
 {
- "code": 71,
- "nom": "1.31.1",
- "date": "2026-12-28T12:44:20.514Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.31.1/IA-gratuite-Singapour-1.31.1.apk",
- "taille": 74884372,
- "sha256": "3f8618c5ea88f2c482fce584fb27cff25011a6f659f22fd1ec03da3cb3a851b8",
+ "code": 72,
+ "nom": "1.32.0",
+ "date": "2026-12-28T14:16:30.548Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.32.0/IA-gratuite-Singapour-1.32.0.apk",
+ "taille": 75036911,
+ "sha256": "f37459d8802b03ce52449fee4412ce569c845990879db4bc81d5bdfc093247ac",
  "historique": [
+  {
+   "code": 72,
+   "nom": "1.32.0",
+   "date": "28/12/2026",
+   "changements": [
+    "BD : des histoires qu’on comprend. On sait qui est qui et ce qu’il veut, les phrases se répondent, et le texte est écrit d’une seule traite.",
+    "BD : mise en page de vrai dessinateur, cases de toutes les formes, bulles posées dans le dessin près de celui qui parle, gros plans et visages marqués. En horreur, on voit la peur.",
+    "BD : le style choisi passe avant tout. Sillage reste Sillage, même en horreur : seules la lumière et la mise en scène changent.",
+    "BD : page « Tous les dialogues » pour tout lire et changer une phrase d’un doigt, avec trois autres idées à la demande.",
+    "Le réalisateur prépare chaque projet avec toi : avec une seule phrase, ou de zéro, pas à pas. Il dit ce qui est possible, propose, et tu valides.",
+    "Le réalisateur : menu plus petit, taille au choix, et de la musique qui continue d’une page à l’autre.",
+    "Mes visages : les personnes choisies sont les héros. Si personne n’est choisi, l’application demande avant d’inventer.",
+    "Personnages : un coffre à part les garde et les remet tout seuls. Ceux qui restent dans les anciennes BD sont récupérés."
+   ]
+  },
   {
    "code": 71,
    "nom": "1.31.1",
