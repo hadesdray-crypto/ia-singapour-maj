@@ -1,11 +1,22 @@
 {
- "code": 70,
- "nom": "1.31.0",
- "date": "2026-12-28T11:54:42.115Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.31.0/IA-gratuite-Singapour-1.31.0.apk",
- "taille": 74873976,
- "sha256": "5f16feb39c4bfe1ca5d956ffdc324ece5f82f0f0daac3f884ea9753a19b4805e",
+ "code": 71,
+ "nom": "1.31.1",
+ "date": "2026-12-28T12:44:20.514Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.31.1/IA-gratuite-Singapour-1.31.1.apk",
+ "taille": 74884372,
+ "sha256": "3f8618c5ea88f2c482fce584fb27cff25011a6f659f22fd1ec03da3cb3a851b8",
  "historique": [
+  {
+   "code": 71,
+   "nom": "1.31.1",
+   "date": "28/12/2026",
+   "changements": [
+    "Fabrique ton héros : l’IA vérifie son dessin avant de le montrer. Un cheval demandé est un vrai cheval ; s’il manque quelque chose, elle recommence.",
+    "Fabrique ton héros : les changements demandés se voient vraiment, et l’ancien dessin reste à côté du nouveau pour choisir.",
+    "Fabrique ton héros : cinq façons de dessiner, d’un doigt : joli manga, presque en vrai, film en 3D, peinture, BD simple.",
+    "BD : les styles n’ajoutent plus d’animaux ou d’objets que personne n’a demandés. Deux nouveaux styles pour les enfants : Joli manga et Presque en vrai."
+   ]
+  },
   {
    "code": 70,
    "nom": "1.31.0",
