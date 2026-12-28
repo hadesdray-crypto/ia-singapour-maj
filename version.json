@@ -1,11 +1,25 @@
 {
- "code": 69,
- "nom": "1.30.0",
- "date": "2026-12-28T04:37:00.948Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.30.0/IA-gratuite-Singapour-1.30.0.apk",
- "taille": 74636303,
- "sha256": "868e3ffaa9350df66b504c81259dfa0bdddd2e706a4317b9a75859b05b676703",
+ "code": 70,
+ "nom": "1.31.0",
+ "date": "2026-12-28T11:54:42.115Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.31.0/IA-gratuite-Singapour-1.31.0.apk",
+ "taille": 74873976,
+ "sha256": "5f16feb39c4bfe1ca5d956ffdc324ece5f82f0f0daac3f884ea9753a19b4805e",
  "historique": [
+  {
+   "code": 70,
+   "nom": "1.31.0",
+   "date": "28/12/2026",
+   "changements": [
+    "BD : 302 styles de dessin et 136 façons de raconter, avec les BD, comics et mangas les plus connus, rangés par catégories.",
+    "BD : 332 catégories à mélanger librement (public, genre, romance, combat, décors, dessin, format), avec une recherche. Même chose pour les styles : on tape un mot, on touche, c’est réglé.",
+    "BD : des dialogues mieux construits, écrits d’après la structure de vraies planches : pas de blague expliquée, pas de phrase répétée, une vraie chute.",
+    "BD : une fois terminée, elle devient un film avec ses voix et ses sous-titres, en un bouton.",
+    "BD des enfants : mets les photos de tes proches, choisis jusqu’à 20 personnages, et 47 dessins rangés en familles.",
+    "Fabrique ton héros : avec de gros boutons ou en parlant avec l’IA. Il sert ensuite de modèle dans toute la BD.",
+    "BD des enfants : à la fin, elle peut devenir une BD qui parle ou un vrai dessin animé."
+   ]
+  },
   {
    "code": 69,
    "nom": "1.30.0",
