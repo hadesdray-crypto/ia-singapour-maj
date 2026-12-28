@@ -1,11 +1,25 @@
 {
- "code": 72,
- "nom": "1.32.0",
- "date": "2026-12-28T14:16:30.548Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.32.0/IA-gratuite-Singapour-1.32.0.apk",
- "taille": 75036911,
- "sha256": "f37459d8802b03ce52449fee4412ce569c845990879db4bc81d5bdfc093247ac",
+ "code": 73,
+ "nom": "1.33.0",
+ "date": "2026-12-28T15:05:54.660Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.33.0/IA-gratuite-Singapour-1.33.0.apk",
+ "taille": 75123406,
+ "sha256": "ab2c27df0f5d061d6a5f0bc696165ff2694672a56f338c69eb55a16280e5d1fd",
  "historique": [
+  {
+   "code": 73,
+   "nom": "1.33.0",
+   "date": "28/12/2026",
+   "changements": [
+    "Le réalisateur n’affiche plus de code et fait vraiment ce qu’il annonce : il change l’histoire ou les plans, change de page si besoin, et obéit à « vas-y ».",
+    "Le réalisateur s’appelle Samy. Tu lui parles, il te répond à voix haute, son texte s’écrit en même temps, puis tu dis oui ou non. Bouton « Créer avec Samy » à l’accueil.",
+    "Après ton oui, Samy fait toutes les étapes tout seul jusqu’au résultat fini : BD à lire, film, clip, images. S’il manque une photo ou une chanson, il te la demande.",
+    "Samy tient dans un petit panneau en bas. « Voir » montre le projet en direct : personnages, chaque case, son image et ses dialogues.",
+    "Écoute améliorée : le téléphone donne plusieurs versions de ta phrase, l’appli garde celle qui a du sens et laisse le temps de réfléchir.",
+    "BD : les personnages et leur monde sont posés d’abord. Nouveau : petites histoires, un gag par bande, formats carré et bandeau.",
+    "BD : un correcteur relit chaque phrase avant le dessin. Rien n’est dit deux fois. Dans les gros plans, la bulle ne couvre plus le visage."
+   ]
+  },
   {
    "code": 72,
    "nom": "1.32.0",
