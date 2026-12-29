@@ -1,11 +1,20 @@
 {
- "code": 76,
- "nom": "1.36.0",
- "date": "2026-12-29T08:00:45.161Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.36.0/IA-gratuite-Singapour-1.36.0.apk",
- "taille": 75253585,
- "sha256": "48956642e6693b2158fbb77fb2572f44f8fc7beb98d4fe9be7cec56cc64952dc",
+ "code": 77,
+ "nom": "1.37.0",
+ "date": "2026-12-29T08:27:35.335Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.37.0/IA-gratuite-Singapour-1.37.0.apk",
+ "taille": 75256261,
+ "sha256": "2fa7fd169adf2d5d289bb8db9cb187e5a8cc376bcdb3c14e1056bd2007fc391b",
  "historique": [
+  {
+   "code": 77,
+   "nom": "1.37.0",
+   "date": "29/12/2026",
+   "changements": [
+    "Studio Clip, « Trouver les paroles automatiquement (Gemini) » : l’envoi de la chanson se voit en pourcentage, puis le temps d’écoute s’affiche. L’écran ne reste plus figé : si l’envoi n’avance plus ou si Gemini ne répond pas, l’application réessaie deux fois, puis le dit clairement.",
+    "Une réponse illisible de Gemini donne un message clair au lieu d’un message technique."
+   ]
+  },
   {
    "code": 76,
    "nom": "1.36.0",
