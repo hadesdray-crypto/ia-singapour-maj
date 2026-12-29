@@ -1,11 +1,22 @@
 {
- "code": 78,
- "nom": "1.38.0",
- "date": "2026-12-29T09:46:32.618Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.38.0/IA-gratuite-Singapour-1.38.0.apk",
- "taille": 75265341,
- "sha256": "f8c0a697e5529c4c20d9f38c2933f013fef87fa1d92f9e2ac5d0f2d97b5a2a4b",
+ "code": 79,
+ "nom": "1.39.0",
+ "date": "2026-12-29T11:07:05.033Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.39.0/IA-gratuite-Singapour-1.39.0.apk",
+ "taille": 76638957,
+ "sha256": "934b70ef02cffc0aac372823dcf3caa04743c9be4f445329e5d49b1b0ac77b4a",
  "historique": [
+  {
+   "code": 79,
+   "nom": "1.39.0",
+   "date": "29/12/2026",
+   "changements": [
+    "Clip : les paroles s'animent mot par mot, en rythme, plus fort sur les refrains (réglage « Paroles animées »)",
+    "Samy : dis « fais-moi une BD, tout seul », il va jusqu'au livre fini, réessaie quand Agnes cale, et s'il bloque il dit quelle étape et pourquoi, avec un bouton Réessayer",
+    "Outils : 6 pages d'outils se chargent maintenant sans Internet",
+    "Clip : un plan sans paroles et sans média trouvé redevient bien une animation"
+   ]
+  },
   {
    "code": 78,
    "nom": "1.38.0",
