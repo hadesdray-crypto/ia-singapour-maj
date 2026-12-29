@@ -1,11 +1,22 @@
 {
- "code": 77,
- "nom": "1.37.0",
- "date": "2026-12-29T08:27:35.335Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.37.0/IA-gratuite-Singapour-1.37.0.apk",
- "taille": 75256261,
- "sha256": "2fa7fd169adf2d5d289bb8db9cb187e5a8cc376bcdb3c14e1056bd2007fc391b",
+ "code": 78,
+ "nom": "1.38.0",
+ "date": "2026-12-29T09:46:32.618Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.38.0/IA-gratuite-Singapour-1.38.0.apk",
+ "taille": 75265341,
+ "sha256": "f8c0a697e5529c4c20d9f38c2933f013fef87fa1d92f9e2ac5d0f2d97b5a2a4b",
  "historique": [
+  {
+   "code": 78,
+   "nom": "1.38.0",
+   "date": "29/12/2026",
+   "changements": [
+    "Studio Clip, images fidèles aux paroles : l’IA comprend d’abord la chanson phrase par phrase et note ce que chaque image doit montrer. Si tu chantes « frigo », le frigo doit être dans l’image.",
+    "Les vidéos, photos et GIF libres sont cherchés avec les mots de ce qui est chanté. Agnes les compare à la phrase ; si rien ne correspond, l’application crée une image sur mesure au lieu d’un symbole.",
+    "Chaque image sur mesure est contrôlée : si l’objet chanté ne se voit pas, elle est refaite une fois. Sous chaque plan, tu vois la phrase chantée et une coche quand le contrôle est bon.",
+    "Les images d’un couplet se suivent dans l’ordre des phrases : une image faite pour une phrase ne revient plus sur une autre."
+   ]
+  },
   {
    "code": 77,
    "nom": "1.37.0",
