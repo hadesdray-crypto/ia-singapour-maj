@@ -1,11 +1,22 @@
 {
- "code": 75,
- "nom": "1.35.0",
- "date": "2026-12-28T18:56:16.042Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.35.0/IA-gratuite-Singapour-1.35.0.apk",
- "taille": 75247129,
- "sha256": "0f24a4e00495f2b24dba29a77f443371f9f3f7dcfdd4dbc69ac3c4aa68d7e3aa",
+ "code": 76,
+ "nom": "1.36.0",
+ "date": "2026-12-29T08:00:45.161Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.36.0/IA-gratuite-Singapour-1.36.0.apk",
+ "taille": 75253585,
+ "sha256": "48956642e6693b2158fbb77fb2572f44f8fc7beb98d4fe9be7cec56cc64952dc",
  "historique": [
+  {
+   "code": 76,
+   "nom": "1.36.0",
+   "date": "29/12/2026",
+   "changements": [
+    "Vidéos par tes PC : une série lancée sur tes PC y reste jusqu’au bout. L’application ne repose plus la question dès que tu touches l’écran, et elle ne part plus toute seule sur Internet.",
+    "Réseau du téléphone faible : au lieu d’annoncer « PC injoignable », l’application réessaie toute seule l’envoi de la demande, le suivi et le téléchargement de la vidéo finie. Le PC ROG reste proposé.",
+    "Film du moine Shaolin : un bouton « Relancer » sur chaque mouvement en échec, sans refaire les autres.",
+    "Le bandeau donne le vrai temps : environ 20 minutes par vidéo sur le PC ROG, une à la fois. L’écran reste allumé pendant la série."
+   ]
+  },
   {
    "code": 75,
    "nom": "1.35.0",
