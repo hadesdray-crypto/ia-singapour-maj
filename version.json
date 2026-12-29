@@ -1,11 +1,22 @@
 {
- "code": 81,
- "nom": "1.40.1",
- "date": "2026-12-29T21:04:35.988Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.40.1/IA-gratuite-Singapour-1.40.1.apk",
- "taille": 76754729,
- "sha256": "92afff5a8d9d817943c93304f09e6834faa108fa98bb8fc480df1ede664375df",
+ "code": 82,
+ "nom": "1.40.2",
+ "date": "2026-12-29T21:53:08.553Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.40.2/IA-gratuite-Singapour-1.40.2.apk",
+ "taille": 76759301,
+ "sha256": "e2a4ed348bde2ebaf96ce9bc1bdbe02001cc500929734f51d38781c5d79c3053",
  "historique": [
+  {
+   "code": 82,
+   "nom": "1.40.2",
+   "date": "29/12/2026",
+   "changements": [
+    "Discussion avec l’IA : une vidéo demandée à vos PC se fabrique en fond. Vous pouvez continuer à parler et demander où elle en est.",
+    "Vidéos : tout ce qui est fabriqué est montré, même la première vidéo quand le contrôle la fait refaire. La raison reste affichée et Samy l’annonce.",
+    "Vidéos : bouton « Dire ce qu’il faut améliorer » sous chaque vidéo. La remarque est gardée pour les suivantes.",
+    "Le reste est celui de la 1.40.1 : nouvelles BD, bande de Samy, relances automatiques, arrêt propre."
+   ]
+  },
   {
    "code": 81,
    "nom": "1.40.1",
