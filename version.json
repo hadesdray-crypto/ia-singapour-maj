@@ -1,11 +1,23 @@
 {
- "code": 79,
- "nom": "1.39.0",
- "date": "2026-12-29T11:07:05.033Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.39.0/IA-gratuite-Singapour-1.39.0.apk",
- "taille": 76638957,
- "sha256": "934b70ef02cffc0aac372823dcf3caa04743c9be4f445329e5d49b1b0ac77b4a",
+ "code": 80,
+ "nom": "1.40.0",
+ "date": "2026-12-29T21:02:37.893Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.40.0/IA-gratuite-Singapour-1.40.0.apk",
+ "taille": 76642433,
+ "sha256": "91c5abfb86f9395b401938de3cc0c835bada1755ecd6fb030bccc3b19cbdea6b",
  "historique": [
+  {
+   "code": 80,
+   "nom": "1.40.0",
+   "date": "29/12/2026",
+   "changements": [
+    "BD : les dialogues sont réécrits. L’histoire est décidée d’abord, chaque page est écrite d’un seul coup, puis relue avec les paroles seules.",
+    "BD : avant de dessiner, Samy raconte l’histoire et la chute. Vous dites oui, ou vous expliquez ce qui ne va pas et c’est réécrit.",
+    "Samy : petite bande de boutons, menus à étages, projecteur carré, bouton « ? » pour savoir où il en est, bouton pour tout arrêter proprement.",
+    "Vidéos des PC : une vidéo qui échoue est redemandée toute seule au PC ROG. Entrée par le PC fixe ou par le PC ROG. Le choix « Mon PC fixe » revient.",
+    "Visages : la page demande avant de les mettre dans les images."
+   ]
+  },
   {
    "code": 79,
    "nom": "1.39.0",
