@@ -1,11 +1,23 @@
 {
- "code": 83,
- "nom": "1.40.3",
- "date": "2026-12-30T07:49:05.243Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.40.3/IA-gratuite-Singapour-1.40.3.apk",
- "taille": 76789729,
- "sha256": "4168e153134dfbc404edabfae86ac458d7fce8c8c8881f84f943e308867d5629",
+ "code": 84,
+ "nom": "1.41.0",
+ "date": "2026-12-30T17:22:36.849Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.41.0/IA-gratuite-Singapour-1.41.0.apk",
+ "taille": 78985839,
+ "sha256": "61d00b2fe150c9babdf224a4916c20c68db774e01207dcc1c65577aea6d2afc1",
  "historique": [
+  {
+   "code": 84,
+   "nom": "1.41.0",
+   "date": "30/12/2026",
+   "changements": [
+    "Studio Clip : clip automatique. Mettez la chanson et vos vidéos, touchez « Monter mon clip tout seul » : tout le clip est monté en rythme, sans rien écrire. Ensuite « Plus rythmé », « Moins rythmé » ou « Autre montage ».",
+    "Tous les formats : une vidéo ou un son que le téléphone ne lit pas tel quel est converti tout seul, dans le téléphone, puis utilisé. Dans le Studio Clip et dans tous les outils.",
+    "Si un fichier ne peut vraiment pas être utilisé, l’application dit pourquoi (son codage) et quoi faire, au lieu d’un simple « format non pris en charge ».",
+    "Samy n’accuse plus un PC quand c’est un fichier du téléphone qui pose problème.",
+    "Paramètres : nouveau réglage « Lire tous les formats » (activé)."
+   ]
+  },
   {
    "code": 83,
    "nom": "1.40.3",
