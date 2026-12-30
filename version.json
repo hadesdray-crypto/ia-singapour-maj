@@ -1,11 +1,23 @@
 {
- "code": 82,
- "nom": "1.40.2",
- "date": "2026-12-29T21:53:08.553Z",
- "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.40.2/IA-gratuite-Singapour-1.40.2.apk",
- "taille": 76759301,
- "sha256": "e2a4ed348bde2ebaf96ce9bc1bdbe02001cc500929734f51d38781c5d79c3053",
+ "code": 83,
+ "nom": "1.40.3",
+ "date": "2026-12-30T07:49:05.243Z",
+ "apk": "https://github.com/hadesdray-crypto/ia-singapour-maj/releases/download/v1.40.3/IA-gratuite-Singapour-1.40.3.apk",
+ "taille": 76789729,
+ "sha256": "4168e153134dfbc404edabfae86ac458d7fce8c8c8881f84f943e308867d5629",
  "historique": [
+  {
+   "code": 83,
+   "nom": "1.40.3",
+   "date": "30/12/2026",
+   "changements": [
+    "Panne corrigée : la correction d’une vidéo (le renard du film) partait avec toutes les vidéos suivantes et les faisait refaire. Chaque correction reste maintenant avec sa propre demande.",
+    "Plus aucune vidéo refaite sans votre demande : la vidéo arrivée est montrée avec le défaut vu par le contrôle, puis on en discute. Réglage dans Paramètres pour la refaire toute seule.",
+    "Arrêt clair : « Arrêter cette vidéo » sous la vidéo en cours, et le bouton carré de Samy visible dès qu’un PC fabrique. La demande est annulée sur le PC.",
+    "Rien ne se perd : une vidéo finie pendant que l’application était fermée est récupérée et montrée. Menu de Samy : « Fabriqué par mes PC » montre tout ce que les PC ont fait.",
+    "Outil Portraits (mode, pub et magazine) : la personne porte maintenant la tenue et les accessoires de l’univers choisi (bijoux, costume, uniforme…) au lieu de rester comme sur sa photo. Aide réécrite."
+   ]
+  },
   {
    "code": 82,
    "nom": "1.40.2",
